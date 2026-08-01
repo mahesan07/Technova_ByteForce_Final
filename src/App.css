@@ -1,0 +1,60 @@
+/* JSXGraph board styling */
+.graph-workspace {
+  width: 100%;
+  height: 380px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.graph-workspace .jxgbox {
+  width: 100%;
+  height: 100%;
+}
+
+/* Practice portal layout */
+.practice-portal {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.portal-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.portal-topbar-inner {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 12px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.portal-meta { flex: 1; min-width: 0; }
+
+.portal-body {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 28px 40px 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .portal-body { grid-template-columns: 1fr; }
+  .portal-topbar-inner { padding: 12px 20px; }
+  .portal-body { padding: 20px; }
+}
+
+.jxgbox {
+  background: #ffffff;
+}

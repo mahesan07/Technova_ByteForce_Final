@@ -1,0 +1,66 @@
+export const errorDetectionQuestions = [
+  {
+    id: 'ed-1',
+    title: 'Find the error in this solution',
+    statement: 'Solve 3x - 9 = 6',
+    steps: [
+      'Step 1: 3x = 6 + 9',
+      'Step 2: 3x = 15',
+      'Step 3: x = 15 - 3',
+      'Step 4: x = 12',
+    ],
+    errorIndex: 2,
+    explanation: 'Step 3 should divide by 3, not subtract: x = 15 / 3 = 5.',
+    correctAnswer: 'x = 5',
+  },
+  {
+    id: 'ed-2',
+    title: 'Find the error in this solution',
+    statement: 'Expand (x + 3)²',
+    steps: [
+      'Step 1: (x + 3)(x + 3)',
+      'Step 2: x² + 3x + 9',
+      'Step 3: Combine like terms',
+    ],
+    errorIndex: 1,
+    explanation: 'The middle term is missing: (x + 3)² = x² + 6x + 9.',
+    correctAnswer: 'x² + 6x + 9',
+  },
+  {
+    id: 'ed-3',
+    title: 'Find the error in this solution',
+    statement: 'Solve x² = 16',
+    steps: [
+      'Step 1: Take the square root of both sides',
+      'Step 2: x = 4',
+    ],
+    errorIndex: 1,
+    explanation: 'The negative root is missing: x = ±4.',
+    correctAnswer: 'x = ±4',
+  },
+  {
+    id: 'ed-4',
+    title: 'Find the error in this solution',
+    statement: 'Solve 2x + 3 = x + 7',
+    steps: [
+      'Step 1: Subtract x from both sides: x + 3 = 7',
+      'Step 2: Subtract 3 from both sides: x = 4',
+    ],
+    errorIndex: -1,
+    explanation: 'This solution is correct. x = 4 satisfies 2(4) + 3 = 4 + 7.',
+    correctAnswer: 'No error — x = 4',
+  },
+  {
+    id: 'ed-5',
+    title: 'Find the error in this solution',
+    statement: 'Find the mean of 2, 3, 7',
+    steps: [
+      'Step 1: Add the values: 2 + 3 + 7 = 12',
+      'Step 2: Divide by the largest value: 12 / 7',
+      'Step 3: Mean ≈ 1.71',
+    ],
+    errorIndex: 1,
+    explanation: 'Divide by the count (n = 3), not the largest value: 12 / 3 = 4.',
+    correctAnswer: 'Mean = 4',
+  },
+];
